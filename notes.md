@@ -1,4 +1,4 @@
-files below are stored in the Mackelab team dropbox folder under dropbox.com/work/team/resources/github_wiki_files/pyIL
+files below are stored in the Mackelab [team dropbox folder](https://www.dropbox.com/work/team/resources/github_wiki_files/)
 
 * overview over some published variational methods (to be extended!)
 
