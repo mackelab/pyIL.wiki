@@ -1,0 +1,1 @@
+a stack of papers on likelihood-free inference can be found [here](https://www.dropbox.com/work/team/read/abc_and_friends)
