@@ -1,4 +1,4 @@
-files below are stored in the Mackelab [team dropbox folder](https://www.dropbox.com/work/team/resources/github_wiki_files/)
+files below are stored in the [Mackelab team dropbox](https://www.dropbox.com/work/team/resources/github_wiki_files/)
 
 * overview over some published variational methods (to be extended!)
 
